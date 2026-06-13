@@ -1,0 +1,5 @@
+# ivan dependencies — intentionally minimal.
+openai>=1.0.0
+
+# For running the tests (optional at runtime):
+pytest>=7.0.0
